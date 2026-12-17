@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#142f27"><meta name="application-name" content="REXX CPNS ACADEMY"><meta name="description" content="REXX CPNS ACADEMY — platform belajar dan simulasi CPNS pribadi."><meta name="color-scheme" content="light dark"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="apple-touch-icon" href="icons/rexx-192.png"><title>REXX CPNS ACADEMY · 7.54.0</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#dashboard" aria-label="REXX CPNS ACADEMY — kembali ke Beranda"><span class="brand-mark">R</span><span><b>REXX</b><small>CPNS ACADEMY</small></span></a>
+    <div class="side-label">NAVIGASI UTAMA</div>
+    <nav id="nav" aria-label="Navigasi utama">
+      <div class="nav-group-label">BERANDA</div><button type="button" class="nav-item active" data-page="dashboard" aria-current="page"><i>▦</i><span class="nav-copy"><b>Beranda</b><small>Ringkasan belajar</small></span></button>
+      <div class="nav-group-label">PERENCANAAN</div><button type="button" class="nav-item" data-page="roadmap"><i>⌁</i><span class="nav-copy"><b>Rencana Belajar</b><small>Atur target harian</small></span></button>
+      <div class="nav-group-label">PUSAT BELAJAR</div><button type="button" class="nav-item" data-page="materials"><i>▤</i><span class="nav-copy"><b>Materi SKD</b><small>TWK · TIU · TKP</small></span></button>
+      <button type="button" class="nav-item" data-page="skb"><i>⌂</i><span class="nav-copy"><b>Persiapan SKB</b><small>Kompetensi & wawancara</small></span></button>
+      <div class="nav-group-label">LATIHAN & UJIAN</div><button type="button" class="nav-item" data-page="bank"><i>☷</i><span class="nav-copy"><b>Bank Soal</b><small>Latihan per topik</small></span></button>
+      <button type="button" class="nav-item" data-page="exam"><i>◷</i><span class="nav-copy"><b>Simulasi CAT</b><small>Ujian berbatas waktu</small></span></button>
+      <div class="nav-group-label">PROGRES</div><button type="button" class="nav-item" data-page="results"><i>▥</i><span class="nav-copy"><b>Evaluasi</b><small>Nilai & perkembangan</small></span></button>
+      <div class="nav-group-label">BANTUAN</div><button type="button" class="nav-item" data-page="guide"><i>ⓘ</i><span class="nav-copy"><b>Panduan CPNS</b><small>Bantuan & data</small></span></button>
+    </nav>
+    <div class="sidebar-bottom"><div class="profile-mini"><div class="avatar">R</div><div><b>Peserta REXX</b><small>Persiapan CPNS</small></div></div><small class="muted">Versi 7.54.0</small></div>
+  </aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
+  <main class="main-area">
+    <header class="topbar"><button type="button" class="mobile-menu" id="menuToggle" aria-label="Buka menu" aria-controls="sidebar" aria-expanded="false">☰</button><div><span class="eyebrow">RUANG BELAJAR & PERSIAPAN CPNS</span><h1 id="pageTitle">Beranda</h1></div><div class="top-actions"><span class="sync-pill"><span class="dot"></span><span id="saveState">Data tersimpan di perangkat ini</span></span><button type="button" class="icon-btn" id="themeToggle" title="Ganti tema">◐</button></div></header>
+    <section id="pageContent" class="page-content"></section>
+    <footer>REXX CPNS ACADEMY · Versi 7.54.0 <span>•</span> Platform belajar pribadi · Materi latihan, bukan kanal resmi pemerintah.</footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
